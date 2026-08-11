@@ -6,3 +6,8 @@ entry level data analyst
 - Excel 
 - SQL
 - powerBI
+
+# SoftSkill
+- communication
+- team Work
+- analytic thinking
