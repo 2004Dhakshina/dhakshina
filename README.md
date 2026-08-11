@@ -16,8 +16,8 @@ entry level data analyst
 - analytic thinking
 
 # EXPERIENCE / INTERNSHIPS
-Data Analytics Intern										June – July 2023
-Cognitive IT Solutions (P) LTD, Tamil Nadu							
+# Data Analytics Intern										June – July 2023
+# Cognitive IT Solutions (P) LTD, Tamil Nadu							
 -	Developed interactive Tableau dashboards and KPI reports to monitor business performance across multiple departments, supporting data-driven decision-making.
 -	Analyzed 10,000+ customer and operational records using Excel and Tableau to identify trends, patterns, and actionable insights for stakeholder reporting.
 -	Performed data cleaning, transformation, validation, and quality checks, improving data accuracy and reducing reporting turnaround time by 30%.
