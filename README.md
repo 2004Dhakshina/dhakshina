@@ -23,3 +23,14 @@ entry level data analyst
 -	Performed data cleaning, transformation, validation, and quality checks, improving data accuracy and reducing reporting turnaround time by 30%.
 -	Collaborated with cross-functional teams to gather business requirements, develop reports and dashboards, and present analytical findings through effective data visualizations.
 
+# PROJECTS
+# IPL Performance Analysis Dashboard | Power BI						(2 Months)
+-	Developed an interactive Power BI dashboard analyzing 15+ IPL seasons using DAX, data modeling, and KPI metrics to evaluate team and player performance.
+-	Created dynamic filters, drill-through reports, and comparative visualizations to identify trends, top performers, and season-wise insights.
+-	Applied data storytelling and visualization techniques to transform complex cricket datasets into actionable insights for decision-making.
+---------
+# Sentiment Analysis for Social Media | BERT & XGBoost					(5 Months)
+-	Built a multi-class sentiment analysis model to classify 32,000+ social media comments into positive, negative, and sarcastic categories.
+-	Performed data preprocessing, feature engineering, and exploratory data analysis (EDA) to improve data quality and model performance.
+-	Achieved 93% classification accuracy by integrating BERT embeddings with XGBoost, improving sarcasm detection performance by 8%.
+-------------
