@@ -1,5 +1,5 @@
 # dhakshina
-hi everyone im dhakshinamoorthy 
+hi everyone i'm dhakshinamoorthy 
 entry level data analyst
 # Technical skill
 - python
